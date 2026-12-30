@@ -269,6 +269,7 @@ class Scanner:
         label(view,'3D X-RAY  /  '+str(len(w.boxes)).zfill(2),92,684,MINT,.57)
         label(view,'Pinch or drag to scan' if self.enabled else 'Mouse only',240,683,WHITE,.47)
         label(view,'G  Gestures     R  Reset     U  Undo     C  Clear     F  Fullscreen     ESC  Exit',523,683,WHITE,.48)
+        label(view,'Created by AHMED FAROUK',20,30,MINT,.6)
         return view,len(faces),len(palms)
 
 def main():
