@@ -46,7 +46,8 @@ Gestures are off by default when playing a video file. Press `G` to turn them on
 
 ## Credits
 
-- Skull model: BodyParts3D, © DBCLS, licensed under CC BY 4.0 (adapted)
+- Skull model: BodyParts3D, © The Database Center for Life Science, licensed under CC BY 4.0 (adapted)
+  https://creativecommons.org/licenses/by/4.0/
 - Face, hand and pose tracking: [MediaPipe](https://github.com/google-ai-edge/mediapipe)
 
 ## License
