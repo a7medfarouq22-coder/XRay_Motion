@@ -4,6 +4,12 @@ __pycache__/
 *.py[cod]
 *.log
 .env
+.envrc
 *.mp4
 *.avi
 *.mov
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
